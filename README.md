@@ -1,25 +1,33 @@
-Development of this repository is currently in a halt, due to lack of time. Updates are comming end of June.
-
-working again ; ) 
-I am very busy at the moment so I would be very thankful for contributions and PR's
-
-## To do
-- [x] Double confirm when deleting conversation
-- [x] remember user preferences
-- [x] theme changer
-- [ ] loading / exporting a conversation
-- [ ] speech output and input (elevenlabs; ex: https://github.com/cogentapps/chat-with-gpt)
-- [ ] load files, ex: https://github.com/mayooear/gpt4-pdf-chatbot-langchain
-- [ ] better documentation
-- [ ] use react / faster backend language ? (newbies may be more confused and discouraged to use it)
- 
-# ChatGPT Clone
-feel free to improve the code / suggest improvements
-
+# Project Overlap 
+UPDATE THIS IMAGE WITH AN EXAMPLE IMAGE 
 <img width="1470" alt="image" src="https://user-images.githubusercontent.com/98614666/232768610-fdeada85-3d21-4cf9-915e-a0ec9f3b7a9f.png">
 
+## Overview
+### Project Abstract
+Overlap is a collaborative chatbot ecosystem designed to enhance peer-to-peer knowledge sharing within a team. Instead of acting as a generic Q&A assistant, the system connects teammates to one another based on overlapping interests, recent learning activity, or self-declared expertise.
 
-## Getting Started
+Each team member has a personal chatbot (e.g., in Slack). When a user asks their bot for help — for example, “Teach me React basics.” — the bot consults a shared, opt-in knowledge index to identify peers who either know or recently asked about React. If a match is found, the bot responds: “Bob has ‘React’ expertise, and Alice asked about React two days ago. Want to connect with them?” 
+
+This replaces solitary AI help with socially intelligent nudges that build team relationships while maintaining individual privacy. Later phases will visualize shared learning across the team through a mind-map view, showing connections between topics and people (opt-in only).
+
+### Novelty
+Why is this novel? Recent work shows that AI is eroding the social fabric inside and outside the classroom. Students are going to TAs, peers, and instructors at the lowest rates ever. That’s a problem because peer support is tightly linked to students’ wellbeing—and without it, students feel more isolated than ever.
+
+_**Our AI directly confronts this. Instead of replacing relationships, it is designed to build them.**_
+
+A second piece of novelty is how we handle “expertise finding.” Academic teams struggle to know who to go to for help. Our AI reduces that cognitive load by matching the questions students ask with the knowledge and experience already present in their community, connecting them to the right expert and strengthening human relationships along the way.
+
+
+# Testing 
+feel free to improve the code / suggest improvements
+
+## Client + Testing
+To test our application, please go here --> https://overlap-chatgpt-clone-oah03fquq-manvender-singhs-projects.vercel.app/chat/
+```
+WARNING: PLEASE DO NOT PROMPT TOO MUCH OR IT WILL START CHARGING YOU
+```
+
+## Getting Started Development
 To get started with this project, you'll need to clone the repository and set up a virtual environment. This will allow you to install the required dependencies without affecting your system-wide Python installation.
 
 ### Prequisites
@@ -28,7 +36,7 @@ Before you can set up a virtual environment, you'll need to have Python installe
 ### Cloning the Repository
 Run the following command to clone the repository:
 ```
-git clone https://github.com/xtekky/chatgpt-clone.git
+git clone this repo
 ```
 
 ### Setting up a Virtual Environment
